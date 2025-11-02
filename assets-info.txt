@@ -1,0 +1,224 @@
+================================================================================
+DR.SALAKKI'S SKINCARE - ASSETS & LINKS INFORMATION
+================================================================================
+
+This file contains all page names, navigation links, and image file references
+used throughout the project. Update this file when adding new pages or assets.
+
+================================================================================
+PAGES & NAVIGATION LINKS
+================================================================================
+
+1. HOME PAGE
+   Route: /
+   Component: frontend/src/pages/Home.js
+   Description: Landing page with hero section, features, and CTA
+
+2. SERVICES PAGE
+   Route: /services
+   Component: frontend/src/pages/Services.js
+   Description: Display all clinic services with booking options
+
+3. DOCTORS PAGE
+   Route: /doctors
+   Component: frontend/src/pages/Doctors.js
+   Description: Showcase doctor profiles and specializations
+
+4. ABOUT US PAGE
+   Route: /about
+   Component: frontend/src/pages/About.js
+   Description: Clinic information, mission, facilities, and timings
+
+5. CONTACT PAGE
+   Route: /contact
+   Component: frontend/src/pages/Contact.js
+   Description: Contact form and clinic location map
+
+6. BOOK APPOINTMENT PAGE
+   Route: /book-appointment
+   Component: frontend/src/pages/BookAppointment.js
+   Description: Patient appointment booking form
+
+7. ADMIN LOGIN PAGE
+   Route: /admin-login
+   Component: frontend/src/pages/AdminLogin.js
+   Description: Login page for admin and doctor access
+
+8. DOCTOR DASHBOARD
+   Route: /doctor-dashboard
+   Component: frontend/src/pages/DoctorDashboard.js
+   Description: Doctor's appointment management dashboard
+
+9. ADMIN DASHBOARD
+   Route: /admin-dashboard
+   Component: frontend/src/pages/AdminDashboard.js
+   Description: Admin's system management dashboard
+
+================================================================================
+NAVIGATION MENU LINKS (Navbar Component)
+================================================================================
+
+Primary Navigation:
+- Home: /
+- Services: /services
+- Doctors: /doctors
+- About Us: /about
+- Contact: /contact
+- Book Appointment: /book-appointment
+- Admin Login: /admin-login (if not logged in)
+- Dashboard: /doctor-dashboard or /admin-dashboard (if logged in)
+
+================================================================================
+IMAGE FILES & ASSETS
+================================================================================
+
+LOGO IMAGE:
+-----------
+File Name: logo-placeholder.png
+Location: frontend/public/logo-placeholder.png
+Status: ⚠️ REPLACE - This is a placeholder
+Description: Logo image displayed in the header/navbar (top-left)
+Size Recommendation: 200x200px or 300x300px (square)
+Format: PNG with transparent background (recommended)
+Current Behavior: If image doesn't exist, shows "DS" placeholder with gradient background
+Replace With: Your actual clinic logo image
+
+GOOGLE MAPS:
+-----------
+File Type: Embedded iframe
+Location: Contact page and Footer
+Status: ✅ Working - Uses Google Maps embed
+Description: Shows clinic location (currently placeholder Times Square location)
+Replace With: Update iframe src with your actual clinic address coordinates
+
+SERVICE CARDS:
+--------------
+File Type: CSS Gradient backgrounds (no images)
+Location: frontend/src/pages/Services.js
+Status: ✅ No replacement needed
+Description: Service cards use gradient backgrounds and emoji icons
+Note: If you want to add images, replace emoji icons with image paths
+
+DOCTOR PROFILE IMAGES:
+----------------------
+File Type: Placeholder divs with initials
+Location: frontend/src/components/DoctorCard.js
+Status: ⚠️ ENHANCE - Currently shows initials in gradient circle
+Description: Doctor profile photos (currently "DS" placeholder)
+Recommendation: Add actual doctor photos or create image files:
+  - doctor-1.png (Dr. Mr Salakki)
+  - doctor-2.png (Dr. Mrs Salakki's)
+Location for images: frontend/public/doctors/
+
+PATIENT UPLOADED IMAGES:
+------------------------
+File Type: Base64 encoded strings
+Location: Stored in data/appointments.xlsx
+Status: ✅ Working - No file replacement needed
+Description: Patient-uploaded photos are converted to base64 and stored in Excel
+Note: Images are not stored as separate files
+
+FAVICON:
+--------
+File Name: Not currently set
+Status: ⚠️ ADD - Consider adding a favicon
+Location: frontend/public/favicon.ico
+Recommendation: Create favicon.ico (32x32px or 16x16px)
+
+================================================================================
+IMAGES TO BE REPLACED/UPDATED
+================================================================================
+
+⚠️ REQUIRED REPLACEMENTS:
+
+1. logo-placeholder.png
+   - Current: Placeholder or "DS" text
+   - Location: frontend/public/logo-placeholder.png
+   - Action: Replace with actual clinic logo
+   - Update in: frontend/src/components/Navbar.js (line 43)
+
+⚠️ RECOMMENDED ENHANCEMENTS:
+
+2. Doctor Profile Images
+   - Current: Initials in gradient circles
+   - Location: frontend/src/components/DoctorCard.js
+   - Action: Add doctor photos
+   - Create folder: frontend/public/doctors/
+   - Add files: doctor-1.png, doctor-2.png
+
+3. Google Maps Location
+   - Current: Times Square placeholder
+   - Location: frontend/src/pages/Contact.js and Footer.js
+   - Action: Update iframe src with actual clinic coordinates
+   - Update in: Contact.js (line with Google Maps embed)
+
+4. Service Card Images (Optional)
+   - Current: CSS gradients with emoji icons
+   - Location: frontend/src/pages/Services.js
+   - Action: Replace emojis with service images if desired
+   - Create folder: frontend/public/services/
+   - Add images for each service
+
+5. Favicon
+   - Current: Not set
+   - Location: frontend/public/favicon.ico
+   - Action: Add clinic logo as favicon
+
+================================================================================
+ASSET FOLDER STRUCTURE RECOMMENDATION
+================================================================================
+
+frontend/public/
+├── logo-placeholder.png          ← REPLACE with actual logo
+├── favicon.ico                    ← ADD favicon
+├── doctors/
+│   ├── doctor-1.png              ← ADD Dr. Mr Salakki photo
+│   └── doctor-2.png              ← ADD Dr. Mrs Salakki's photo
+└── services/                      ← OPTIONAL - Add service images
+    ├── acne-treatment.jpg
+    ├── laser-hair-removal.jpg
+    └── ... (other service images)
+
+================================================================================
+INLINE STYLES & CSS GRADIENTS (No Replacement Needed)
+================================================================================
+
+✅ These are working as intended - no image files required:
+- Animated gradient background on Home page
+- Service card gradient backgrounds
+- Doctor card gradient backgrounds
+- Wave animations
+- All CSS-based animations and effects
+
+================================================================================
+UPDATING IMAGES IN CODE
+================================================================================
+
+To update the logo:
+1. Replace frontend/public/logo-placeholder.png with your logo
+2. Keep the filename as "logo-placeholder.png" OR update Navbar.js line 43
+
+To update doctor images:
+1. Add images to frontend/public/doctors/
+2. Update DoctorCard.js to use: src={`/doctors/${doctor.photo}`}
+3. Add photo property to doctor objects in Doctors.js
+
+To update Google Maps:
+1. Get your clinic coordinates from Google Maps
+2. Update the iframe src in Contact.js and Footer.js
+3. Replace the placeholder coordinates in the URL
+
+================================================================================
+NOTES
+================================================================================
+
+- All patient-uploaded images are stored as base64 in Excel (no separate files)
+- Logo fallback shows "DS" if image file is missing
+- All other images use CSS gradients or placeholders
+- Images should be optimized for web (compressed, appropriate size)
+- Recommended image formats: PNG (logos), JPG (photos), SVG (icons/vectors)
+
+================================================================================
+Last Updated: December 2024
+================================================================================
+

@@ -1,0 +1,10 @@
+node_modules/
+frontend/node_modules/
+data/
+.env
+.DS_Store
+*.log
+build/
+dist/
+.cache/
+
